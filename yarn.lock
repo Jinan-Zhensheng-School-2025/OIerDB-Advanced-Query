@@ -2489,7 +2489,7 @@ __metadata:
     monaco-editor: "npm:^0.52.2"
     plausible-tracker: "npm:^0.3.8"
     react: "npm:^18.2.0"
-    react-chartjs-2: "npm:^4.3.1"
+    react-chartjs-2: "npm:^6.0.2"
     react-dom: "npm:^18.2.0"
     react-helmet: "npm:^6.1.0"
     react-router-dom: "npm:6.2.1"
@@ -4165,13 +4165,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-chartjs-2@npm:^4.3.1":
-  version: 4.3.1
-  resolution: "react-chartjs-2@npm:4.3.1"
+"react-chartjs-2@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "react-chartjs-2@npm:6.0.2"
   peerDependencies:
-    chart.js: ^3.5.0
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0
-  checksum: 10c0/cac2500751e812c972d405eeeda9c94bd78a5190c09c4b922d9d888b7d71c0f5a55e3a4f807ce3fed8b32b8d5ccc4cf6f09f402cf64f82fb024e56970226686d
+    chart.js: ^4.1.1
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/e6ae5b1aa3029942e755ddde252a38c042ce7895d3573878e2c92695e3a5022d58c5f91b3a4bdb2bbc90de67b5c9d418f37c505967b8bb287341c9030b98ce3d
   languageName: node
   linkType: hard
 
